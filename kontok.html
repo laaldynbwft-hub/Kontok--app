@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>كونتوك | منصتك الجزائرية للتواصل والتجارة</title>
+<meta name="claude:search" content="كونتوك: هيكل منصة جزائرية تجمع التواصل الاجتماعي والتجارة الإلكترونية بواجهة عربية من اليمين إلى اليسار. تتنقل فيها بين الرئيسية والسوق والرسائل والإشعارات والحساب. المرحلة الأولى: التصميم والتنقل وصفحات التسجيل بلا بيانات حقيقية بعد.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E3B3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E3B3A;--ink2:#165250;--saf:#F2A33A;--paper:#F5F6F3;--card:#fff;--tx:#18211F;--mut:#66726F;--line:#DDE3DF;--red:#B3412F;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0B1413;--card:#13201E;--tx:#E9EFEC;--mut:#93A29E;--line:#25352F}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--paper);color:var(--tx);font-family:'Readex Pro',Tahoma,'Segoe UI',sans-serif;line-height:1.7;font-size:15px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ink);color:#fff}
+.top-in{max-width:1040px;margin:auto;display:flex;align-items:center;gap:14px;padding:10px 16px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:21px}
+.logo small{display:none;font-weight:400;font-size:12px;opacity:.75}
+.zel{height:6px;background:repeating-linear-gradient(90deg,var(--saf) 0 10px,var(--ink2) 10px 20px)}
+.tabs{display:none;margin-inline-start:auto;gap:4px}
+.tabs a,.bar a{display:flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;color:#fff;opacity:.8;font-size:14px}
+.tabs a.on{background:var(--ink2);opacity:1}
+.bar{position:fixed;bottom:0;inset-inline:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px))}
+.bar a{flex-direction:column;gap:0;font-size:11px;color:var(--mut);opacity:1;padding:4px 8px;min-width:58px}
+.bar a.on{color:var(--ink);font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bar a.on{color:var(--saf)}}
+.bar a.on svg{stroke:var(--saf);fill:var(--saf);fill-opacity:.25}
+.ico{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+main{max-width:640px;margin:auto;padding:18px 16px 96px}
+h1{font-size:24px;margin:4px 0 14px;line-height:1.4}
+h2{font-size:17px;margin:0 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.empty{text-align:center;padding:30px 16px;color:var(--mut)}
+.empty b{display:block;color:var(--tx);font-size:16px;margin-bottom:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:10px;padding:11px 18px;font-weight:500;cursor:pointer;background:var(--ink);color:#fff}
+.btn.saf{background:var(--saf);color:#2A1C00}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.hero{background:var(--ink);color:#fff;border-radius:16px;padding:22px 18px;margin-bottom:14px;position:relative;overflow:hidden}
+.hero p{margin:0 0 14px;opacity:.85}
+.hero::after{content:"";position:absolute;inset-inline-start:-30px;bottom:-30px;width:130px;height:130px;background:conic-gradient(from 22deg,var(--saf) 0 25%,transparent 0 50%,var(--saf) 0 75%,transparent 0);opacity:.18;border-radius:12px;transform:rotate(22deg)}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+input[disabled],select[disabled]{opacity:.6}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.ph{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.ph:first-of-type{border-top:0}
+.dot{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;border:1.5px solid var(--line);color:var(--mut)}
+.ph.done .dot{background:var(--saf);border-color:var(--saf);color:#2A1C00;font-weight:700}
+.ph.now .dot{border-color:var(--saf);color:var(--tx)}
+.ph span{display:block;font-size:12px;color:var(--mut)}
+.row{display:flex;gap:10px;align-items:center}
+.av{width:64px;height:64px;border-radius:50%;background:var(--line);display:grid;place-items:center;color:var(--mut)}
+@media (min-width:760px){.tabs{display:flex}.bar{display:none}.logo small{display:block}main{padding-bottom:40px}}
+@media (prefers-reduced-motion:no-preference){.btn{transition:transform .12s}.btn:active{transform:scale(.97)}}
+.msg{padding:10px 12px;border-radius:10px;margin-top:12px;font-size:14px}.msg.err{background:#B3412F22;border:1px solid var(--red)}.msg.ok{background:#2E7D5B22;border:1px solid #2E7D5B}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.3/dist/umd/supabase.js"></script>
+<script>
+const {useState,useEffect}=React;
+const html=htm.bind(React.createElement);
+const P={
+home:'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',
+market:'M4 9l1-5h14l1 5M4 9v11h16V9M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9',
+chat:'M21 12a8 8 0 0 1-11.6 7.1L3 20l1-4.6A8 8 0 1 1 21 12z',
+bell:'M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4',
+user:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0'};
+const Icon=({n})=>html`<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d=${P[n]}/></svg>`;
+const Mark=()=>html`<svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="3" fill="#F2A33A"/><rect x="7" y="7" width="26" height="26" rx="3" fill="#F2A33A" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="6.5" fill="#0E3B3A"/><path d="M17.5 16.5v7M17.5 20.2l4.5-3.7M17.8 20l4.3 3.5" stroke="#F2A33A" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>`;
+const NAV=[['home','الرئيسية','home'],['market','السوق','market'],['messages','الرسائل','chat'],['notifications','الإشعارات','bell'],['profile','حسابي','user']];
+const PHASES=[['تأسيس المشروع والتصميم والتنقل',1],['قاعدة البيانات Supabase',1],['التسجيل والملفات الشخصية',0],['المنشورات والتعليقات والمتابعة',0],['الرسائل والإشعارات',0],['المتاجر والمنتجات والسلة',0],['الطلبات والدفع عند الاستلام',0],['لوحة الإدارة والأمان',0],['الاختبار وإصلاح الأخطاء',0],['النشر على الإنترنت',0]];
+const getRoute=()=>{const h=location.hash.replace(/^#\/?/,'');return PAGES[h]?h:'home'};
+function Empty({t,d,children}){return html`<div class="card empty"><b>${t}</b>${d}${children}</div>`}
+function Soon({p}){return html`<p class="note">هذه الميزة تُفعَّل في المرحلة ${p}.</p>`}
+function Home({user}){return html`<div>
+<div class="hero"><h1 style=${{margin:'0 0 6px'}}>أهلاً بك في كونتوك</h1><p>منصتك الجزائرية للتواصل والتجارة.</p>
+${!user&&html`<a class="btn saf" href="#register">أنشئ حسابك</a>`}</div>
+<div class="card"><h2>ما نشر أحد بعد</h2><input disabled placeholder="بماذا تفكر؟" aria-label="منشور جديد"/><${Soon} p=${4}/></div>
+<div class="card"><h2>مراحل بناء المنصة</h2>
+${PHASES.map((x,i)=>html`<div key=${i} class=${'ph '+(x[1]?'done':i==2?'now':'')}><div class="dot">${x[1]?'✓':i+1}</div><div>${x[0]}<span>${x[1]?'اكتملت':i==2?'التالية':'قيد الانتظار'}</span></div></div>`)}</div></div>`}
+function Market(){return html`<div><h1>السوق</h1>
+<${Empty} t="لا توجد متاجر بعد" d="سيجد المشترون هنا منتجات بائعين من كل ولايات الجزائر، بالدينار الجزائري والدفع عند الاستلام."><p class="note">المتاجر والمنتجات تُفعَّل في المرحلة 6.</p><//></div>`}
+function Messages(){return html`<div><h1>الرسائل</h1><${Empty} t="لا توجد محادثات" d="ستظهر هنا رسائلك الخاصة مع الأصدقاء والبائعين."><${Soon} p=${5}/><//></div>`}
+function Notifs(){return html`<div><h1>الإشعارات</h1><${Empty} t="لا توجد إشعارات" d="ستصلك هنا الإعجابات والتعليقات وتحديثات طلباتك."><${Soon} p=${5}/><//></div>`}
+const sb=supabase.createClient('https://xeioptqondogsbicluts.supabase.co','sb_publishable_deDQHSZCLFovk-QtMUDgvg_lqMhuVAB');
+const PH=/^(\+213|0)[567][0-9]{8}$/;
+const errMsg=e=>{const t=(e.message||'').toLowerCase();return t.includes('already')?'هذا البريد مسجَّل مسبقاً':t.includes('invalid login')?'البريد أو كلمة المرور غير صحيحة':t.includes('not confirmed')?'أكِّد بريدك الإلكتروني أولاً':t.includes('rate')?'محاولات كثيرة، انتظر قليلاً ثم أعد المحاولة':'حدث خطأ: '+e.message};
+const Msg=({m})=>m?html`<div class=${'msg '+m[0]} role="alert">${m[1]}</div>`:null;
+function useUser(){const [u,setU]=useState(undefined);useEffect(()=>{sb.auth.getSession().then(({data})=>setU(data.session?data.session.user:null));const {data:l}=sb.auth.onAuthStateChange((_e,s)=>setU(s?s.user:null));return()=>l.subscription.unsubscribe()},[]);return u}
+function Geo({w,c,setW,setC}){
+const [ws,setWs]=useState([]),[cs,setCs]=useState([]);
+useEffect(()=>{sb.from('wilayas').select('id,name_ar').order('id').then(r=>setWs(r.data||[]))},[]);
+useEffect(()=>{setCs([]);if(w)sb.from('communes').select('id,name_ar').eq('wilaya_id',w).order('name_ar').then(r=>setCs(r.data||[]))},[w]);
+return html`<label for="w">الولاية</label><select id="w" value=${w} onChange=${e=>{setW(e.target.value);setC('')}}><option value="">اختر الولاية</option>${ws.map(x=>html`<option key=${x.id} value=${x.id}>${x.id} - ${x.name_ar}</option>`)}</select>
+<label for="c">البلدية</label><select id="c" value=${c} onChange=${e=>setC(e.target.value)} disabled=${!w}><option value="">اختر البلدية</option>${cs.map(x=>html`<option key=${x.id} value=${x.id}>${x.name_ar}</option>`)}</select>`}
+function Profile({user}){
+const [d,setD]=useState({full_name:'',bio:'',phone:''}),[w,setW]=useState(''),[c,setC]=useState(''),[m,setM]=useState(null),[b,setB]=useState(false);
+useEffect(()=>{if(!user)return;sb.from('profiles').select('full_name,bio,wilaya_id,commune_id').eq('id',user.id).single().then(r=>{if(r.data){setD(x=>({...x,full_name:r.data.full_name||'',bio:r.data.bio||''}));setW(r.data.wilaya_id?String(r.data.wilaya_id):'');setC(r.data.commune_id?String(r.data.commune_id):'')}});sb.rpc('my_phone').then(r=>setD(x=>({...x,phone:r.data||''})))},[user]);
+if(user===undefined)return html`<p class="note">جارٍ التحميل...</p>`;
+if(!user)return html`<div><h1>حسابي</h1><div class="card"><div class="row"><div class="av"><${Icon} n="user"/></div><div><b>زائر</b><div class="note" style=${{margin:0}}>لم تسجّل الدخول بعد</div></div></div><div class="row" style=${{marginTop:14}}><a class="btn" href="#login">تسجيل الدخول</a><a class="btn ghost" href="#register">حساب جديد</a></div></div></div>`;
+const up=k=>e=>setD({...d,[k]:e.target.value});
+const save=async ev=>{ev.preventDefault();setM(null);const phone=d.phone.replace(/[\s.-]/g,'');
+if(d.full_name.trim().length<2)return setM(['err','اكتب اسمك الكامل']);
+if(phone&&!PH.test(phone))return setM(['err','رقم الهاتف غير صحيح (مثال: 0555123456)']);
+setB(true);const {error}=await sb.from('profiles').update({full_name:d.full_name.trim(),bio:d.bio.trim()||null,phone:phone||null,wilaya_id:w?+w:null,commune_id:c?+c:null}).eq('id',user.id);setB(false);
+setM(error?['err','تعذّر الحفظ: '+error.message]:['ok','تم حفظ بياناتك'])};
+return html`<div><h1>حسابي</h1><form class="card" onSubmit=${save}>
+<div class="row"><div class="av"><${Icon} n="user"/></div><div><b>${d.full_name||'مستخدم كونتوك'}</b><div class="note" dir="ltr" style=${{margin:0}}>${user.email}</div></div></div>
+<label for="n">الاسم الكامل</label><input id="n" value=${d.full_name} onChange=${up('full_name')}/>
+<label for="ph">رقم الهاتف (+213)</label><input id="ph" dir="ltr" placeholder="0555123456" value=${d.phone} onChange=${up('phone')}/>
+<label for="bio">نبذة عنك</label><input id="bio" maxlength="300" value=${d.bio} onChange=${up('bio')}/>
+<${Geo} w=${w} c=${c} setW=${setW} setC=${setC}/>
+<${Msg} m=${m}/>
+<div class="row" style=${{marginTop:14}}><button class="btn saf" disabled=${b}>${b?'جارٍ الحفظ...':'حفظ'}</button><button type="button" class="btn ghost" onClick=${()=>sb.auth.signOut()}>تسجيل الخروج</button></div></form></div>`}
+function Login(){
+const [e,setE]=useState(''),[p,setP]=useState(''),[m,setM]=useState(null),[b,setB]=useState(false);
+const go=async ev=>{ev.preventDefault();setB(true);setM(null);const {error}=await sb.auth.signInWithPassword({email:e.trim(),password:p});setB(false);if(error)setM(['err',errMsg(error)]);else location.hash='profile'};
+return html`<div><h1>تسجيل الدخول</h1><form class="card" onSubmit=${go}>
+<label for="e">البريد الإلكتروني</label><input id="e" type="email" dir="ltr" required value=${e} onChange=${x=>setE(x.target.value)}/>
+<label for="p">كلمة المرور</label><input id="p" type="password" dir="ltr" required value=${p} onChange=${x=>setP(x.target.value)}/>
+<p style=${{marginTop:14}}><button class="btn" disabled=${b}>${b?'جارٍ الدخول...':'دخول'}</button></p><${Msg} m=${m}/>
+<p class="note">ليس لديك حساب؟ <a href="#register" style=${{textDecoration:'underline'}}>أنشئ حسابًا</a></p></form></div>`}
+function Register(){
+const [f,setF]=useState({name:'',phone:'',email:'',pw:''}),[w,setW]=useState(''),[c,setC]=useState(''),[m,setM]=useState(null),[b,setB]=useState(false);
+const up=k=>e=>setF({...f,[k]:e.target.value});
+const go=async ev=>{ev.preventDefault();setM(null);const name=f.name.trim(),phone=f.phone.replace(/[\s.-]/g,'');
+if(name.length<2)return setM(['err','اكتب اسمك الكامل']);
+if(!PH.test(phone))return setM(['err','رقم الهاتف غير صحيح (مثال: 0555123456)']);
+if(!w||!c)return setM(['err','اختر الولاية والبلدية']);
+if(f.pw.length<8)return setM(['err','كلمة المرور 8 أحرف على الأقل']);
+setB(true);const {data,error}=await sb.auth.signUp({email:f.email.trim(),password:f.pw,options:{data:{full_name:name}}});
+if(error){setB(false);return setM(['err',errMsg(error)])}
+if(data.session){const r=await sb.from('profiles').update({phone,wilaya_id:+w,commune_id:+c}).eq('id',data.user.id);setB(false);if(r.error)setM(['err','أُنشئ الحساب لكن تعذّر حفظ الهاتف والولاية، أكملهما من صفحة حسابي']);else location.hash='profile'}
+else{setB(false);setM(['ok','أُنشئ الحساب. افتح رسالة التأكيد في بريدك ثم سجّل الدخول، وأكمل الهاتف والولاية من صفحة حسابي.'])}};
+return html`<div><h1>إنشاء حساب</h1><form class="card" onSubmit=${go}>
+<label for="n">الاسم الكامل</label><input id="n" required value=${f.name} onChange=${up('name')}/>
+<label for="ph">رقم الهاتف (+213)</label><input id="ph" dir="ltr" required placeholder="0555123456" value=${f.phone} onChange=${up('phone')}/>
+<${Geo} w=${w} c=${c} setW=${setW} setC=${setC}/>
+<label for="em">البريد الإلكتروني</label><input id="em" type="email" dir="ltr" required value=${f.email} onChange=${up('email')}/>
+<label for="pw">كلمة المرور (8 أحرف على الأقل)</label><input id="pw" type="password" dir="ltr" required value=${f.pw} onChange=${up('pw')}/>
+<p style=${{marginTop:14}}><button class="btn saf" disabled=${b}>${b?'جارٍ الإنشاء...':'إنشاء الحساب'}</button></p><${Msg} m=${m}/></form></div>`}
+const PAGES={home:Home,market:Market,messages:Messages,notifications:Notifs,profile:Profile,login:Login,register:Register};
+function App(){
+const user=useUser();
+const [r,setR]=useState(getRoute());
+useEffect(()=>{const f=()=>{setR(getRoute());window.scrollTo(0,0)};window.addEventListener('hashchange',f);return()=>window.removeEventListener('hashchange',f)},[]);
+const Page=PAGES[r]||(()=>html`<${Empty} t="الصفحة غير موجودة" d="ربما تغيّر الرابط."><p><a class="btn" href="#home">العودة للرئيسية</a></p><//>`);
+const cur=['login','register'].includes(r)?'profile':r;
+return html`<div>
+<header class="top"><div class="top-in"><a class="logo" href="#home"><${Mark}/><span>كونتوك<small>منصتك الجزائرية للتواصل والتجارة</small></span></a>
+<nav class="tabs" aria-label="التنقل الرئيسي">${NAV.map(x=>html`<a key=${x[0]} href=${'#'+x[0]} class=${cur==x[0]?'on':''}><${Icon} n=${x[2]}/>${x[1]}</a>`)}</nav></div><div class="zel"></div></header>
+<main><${Page} user=${user}/></main>
+<nav class="bar" aria-label="التنقل">${NAV.map(x=>html`<a key=${x[0]} href=${'#'+x[0]} class=${cur==x[0]?'on':''} aria-current=${cur==x[0]?'page':null}><${Icon} n=${x[2]}/>${x[1]}</a>`)}</nav></div>`}
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App}/>`);
+</script>
+</body>
+</html>
